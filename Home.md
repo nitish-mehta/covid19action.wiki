@@ -1,7 +1,7 @@
 Welcome to the covid19action wiki!
 
 
-Next improvements
+### Next improvements
 
 - [ ] Highlight PWA capabilities - Add to Home Screen button
 - [ ] Implement Share button (it should provide message in English + Regional Language)
@@ -11,7 +11,7 @@ Next improvements
 - [ ] Make it relevant for different countries (Generic info)
 - [ ] Rethink Home Screen layout - More sections in future
 
-Content enhancements
+### Content enhancements
 - [ ] Add WhatsApp helpline number links (WHO : +41 79 893 18 92)  (GOI : +91 90131 51515)
 - [ ] Update contributor and sponsor section 
 - [ ] Change symptoms as per WHO standards. 
@@ -20,7 +20,7 @@ Content enhancements
 - [ ] Add more visualization driven content (simulation)
 - [ ] Explore chart and real time data from from [OurWorldInData](https://ourworldindata.org/coronavirus)
 
- Translation App Improvements 
+ ### Translation App Improvements 
 - [ ] Dedicated page for covid19action 
 - [ ] Easier PR creation to allow contribution from 
 - [ ] Slack notification whenever a new PR for translation is created (GitHub secrets usage for links)
