@@ -18,6 +18,7 @@ Welcome to the covid19action wiki!
 - [ ] Improve responses to the questions - different section for Government advisory and General Guidance
 - [ ] Dedicated Social Distancing Page
 - [ ] Add more visualization driven content (simulation)
+- [ ] Add FAQ section
 - [ ] Explore chart and real time data from from [OurWorldInData](https://ourworldindata.org/coronavirus)
 
  ### Translation App Improvements 
