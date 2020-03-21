@@ -20,6 +20,9 @@ Content enhancements
 - [ ] Add more visualization driven content (simulation)
 - [ ] Explore chart and real time data from from [OurWorldInData](https://ourworldindata.org/coronavirus)
 
- 
+ Translation App Improvements 
+- [ ] Dedicated page for covid19action 
+- [ ] Easier PR creation to allow contribution from 
+- [ ] Slack notification whenever a new PR for translation is created (GitHub secrets usage for links)
 
 
