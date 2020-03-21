@@ -20,6 +20,7 @@ Welcome to the covid19action wiki!
 - [ ] Add more visualization driven content (simulation)
 - [ ] Add FAQ section
 - [ ] Explore chart and real time data from from [OurWorldInData](https://ourworldindata.org/coronavirus)
+- [ ] Gratitude sharing space / Janta curfew helper
 
  ### Translation App Improvements 
 - [ ] Dedicated page for covid19action 
